@@ -1,0 +1,23 @@
+{
+  "name": "prompt2live",
+  "version": "0.3.1",
+  "description": "Publish React prototypes and static HTML sites over HTTPS for seven days. No account or card required.",
+  "author": {
+    "name": "Francesco Gruner"
+  },
+  "homepage": "https://prompt2live.mspincloud.com/plugin",
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Prompt2Live",
+    "shortDescription": "Publish a demo for seven days",
+    "developerName": "Francesco Gruner",
+    "category": "Developer Tools",
+    "brandColor": "#C6FF67",
+    "composerIcon": "./.claude-plugin/icon.png",
+    "websiteURL": "https://prompt2live.mspincloud.com/plugin",
+    "privacyPolicyURL": "https://prompt2live.mspincloud.com/privacy",
+    "termsOfServiceURL": "https://prompt2live.mspincloud.com/terms",
+    "supportURL": "https://prompt2live.mspincloud.com/support"
+  }
+}

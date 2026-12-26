@@ -21,12 +21,21 @@ Choose one method. The free MCP server uses Streamable HTTP at `https://prompt2l
 | [VS Code with GitHub Copilot](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522prompt2live%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fprompt2live.mspincloud.com%252Fmcp%252Ffree%2522%257D) | Open the link to review the connection, or merge [the server entry](examples/vscode.mcp.json) into `.vscode/mcp.json`. |
 | [Cursor](https://cursor.com/install-mcp?name=prompt2live&config=eyJ1cmwiOiJodHRwczovL3Byb21wdDJsaXZlLm1zcGluY2xvdWQuY29tL21jcC9mcmVlIn0%3D) | Review and install the server or merge [this entry](examples/cursor.mcp.json) into `.cursor/mcp.json`. |
 | Claude Code | `claude mcp add --transport http prompt2live https://prompt2live.mspincloud.com/mcp/free` |
-| Codex | `codex mcp add prompt2live --url https://prompt2live.mspincloud.com/mcp/free` |
-| Gemini CLI | `gemini mcp add --transport http prompt2live https://prompt2live.mspincloud.com/mcp/free` or use [the settings example](examples/gemini.settings.json). |
+| Codex | Use the marketplace commands below or add [this entry](examples/codex.toml) to `~/.codex/config.toml` for MCP only. |
+| Gemini CLI | `gemini mcp add --scope user --transport http prompt2live https://prompt2live.mspincloud.com/mcp/free` or use [the settings example](examples/gemini.settings.json). Run `gemini mcp list` in a trusted project. |
 | Cline | In MCP Servers, add a remote HTTP server called prompt2live with the URL above. |
 | OpenCode | Merge [the MCP entry](examples/opencode.json) into your OpenCode configuration. |
 | Claude and ChatGPT | If your account allows custom remote MCP connectors, use the URL above. Availability depends on your client and workspace. This project is independently distributed. |
 | Other agents | Read [SKILL.md](skills/prompt2live/SKILL.md) for the HTTPS API and limits. If the agent cannot call external services, upload a ZIP or file on the [web](https://prompt2live.mspincloud.com/gratis). |
+
+### Codex CLI
+
+```sh
+codex plugin marketplace add francescogruner/prompt2live
+codex plugin add prompt2live@mspincloud
+```
+
+Restart Codex after installing. If you see an unexpected OAuth prompt from direct MCP registration, cancel it and use the plugin or the TOML entry. The separate private Studio endpoint requires a login. The [official MCP registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/com.mspincloud.prompt2live%2Fprompt2live/versions/latest) covers free publishing.
 
 ### Install the skill instead
 

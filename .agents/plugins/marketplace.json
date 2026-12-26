@@ -1,0 +1,20 @@
+{
+  "name": "mspincloud",
+  "interface": {
+    "displayName": "MSP In Cloud"
+  },
+  "plugins": [
+    {
+      "name": "prompt2live",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

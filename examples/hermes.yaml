@@ -1,0 +1,3 @@
+mcp_servers:
+  prompt2live:
+    url: "https://prompt2live.mspincloud.com/mcp/free"

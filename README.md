@@ -24,6 +24,7 @@ Choose one method. The free MCP server uses Streamable HTTP at `https://prompt2l
 | Codex | Use the marketplace commands below or add [this entry](examples/codex.toml) to `~/.codex/config.toml` for MCP only. |
 | Gemini CLI | `gemini mcp add --scope user --transport http prompt2live https://prompt2live.mspincloud.com/mcp/free` or use [the settings example](examples/gemini.settings.json). Run `gemini mcp list` in a trusted project. |
 | Cline | In MCP Servers, add a remote HTTP server called prompt2live with the URL above. |
+| Hermes Agent | Merge [the entry](examples/hermes.yaml) into your Hermes config.yaml. Check with `hermes mcp test prompt2live`. |
 | OpenCode | Merge [the MCP entry](examples/opencode.json) into your OpenCode configuration. |
 | Claude and ChatGPT | If your account allows custom remote MCP connectors, use the URL above. Availability depends on your client and workspace. This project is independently distributed. |
 | Other agents | Read [SKILL.md](skills/prompt2live/SKILL.md) for the HTTPS API and limits. If the agent cannot call external services, upload a ZIP or file on the [web](https://prompt2live.mspincloud.com/gratis). |

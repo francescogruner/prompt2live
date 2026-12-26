@@ -1,0 +1,14 @@
+{
+  "mcp": {
+    "servers": {
+      "prompt2live": {
+        "enabled": true,
+        "url": "https://prompt2live.mspincloud.com/mcp/free",
+        "transport": "streamable-http",
+        "toolFilter": {
+          "include": ["publish_free_app", "publish_free_site"]
+        }
+      }
+    }
+  }
+}

@@ -4,6 +4,12 @@ Turn a React prototype or a single HTML page into a public HTTPS demo for **seve
 
 [Try it in your browser](https://prompt2live.mspincloud.com/gratis) · [Connect an agent · EN / IT](https://prompt2live.mspincloud.com/plugin#connect)
 
+## Add publishing to your AI product
+
+Offer a seven-day public link when someone asks to put a prototype online. The host can integrate once, so users can publish without installing a connector themselves. The [Node.js adapter](sdk/prompt2live.mjs) binds the approved version, keeps management links out of model responses and handles duplicate calls on the same request. Try the offline walkthrough with `node examples/agent-demo.mjs`.
+
+[Integration guide](AGENT-INTEGRATION.md) · [Agent quickstart](https://prompt2live.mspincloud.com/agents) · [OpenAPI](https://prompt2live.mspincloud.com/openapi.json)
+
 ## Ask your AI
 
 > Build a mobile-friendly color palette in React with a shuffle button. Show me the draft and wait for approval.
@@ -25,6 +31,7 @@ Choose one method. The free MCP server uses Streamable HTTP at `https://prompt2l
 | Gemini CLI | `gemini mcp add --scope user --transport http prompt2live https://prompt2live.mspincloud.com/mcp/free` or use [the settings example](examples/gemini.settings.json). Run `gemini mcp list` in a trusted project. |
 | Cline | In MCP Servers, add a remote HTTP server called prompt2live with the URL above. |
 | Hermes Agent | Merge [the entry](examples/hermes.yaml) into your Hermes config.yaml. Check with `hermes mcp test prompt2live`. |
+| OpenClaw | Follow [the private agent setup](AGENT-INTEGRATION.md#openclaw) to configure [the server](examples/openclaw.json) and require approval. |
 | OpenCode | Merge [the MCP entry](examples/opencode.json) into your OpenCode configuration. |
 | Claude and ChatGPT | If your account allows custom remote MCP connectors, use the URL above. Availability depends on your client and workspace. This project is independently distributed. |
 | Other agents | Read [SKILL.md](skills/prompt2live/SKILL.md) for the HTTPS API and limits. If the agent cannot call external services, upload a ZIP or file on the [web](https://prompt2live.mspincloud.com/gratis). |

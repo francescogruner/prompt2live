@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.mspincloud.prompt2live/prompt2live",
+  "title": "Prompt2Live",
+  "description": "Publish React demos and static HTML sites over HTTPS for seven days. No account or card required.",
+  "version": "0.3.0",
+  "websiteUrl": "https://prompt2live.mspincloud.com/plugin",
+  "repository": {
+    "url": "https://github.com/francescogruner/prompt2live",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://prompt2live.mspincloud.com/brand.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://prompt2live.mspincloud.com/mcp/free"
+    }
+  ]
+}

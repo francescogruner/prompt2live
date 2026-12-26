@@ -1,0 +1,15 @@
+{
+  "name": "mspincloud",
+  "description": "Publish user-approved web demos with Prompt2Live by MSP In Cloud.",
+  "owner": {
+    "name": "Francesco Gruner"
+  },
+  "plugins": [
+    {
+      "name": "prompt2live",
+      "source": "./",
+      "description": "Publish React prototypes and static HTML sites over HTTPS for seven days. No account or card required.",
+      "version": "0.3.0"
+    }
+  ]
+}

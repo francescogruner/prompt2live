@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "prompt2live": {
+      "type": "http",
+      "url": "https://prompt2live.mspincloud.com/mcp/free"
+    }
+  }
+}

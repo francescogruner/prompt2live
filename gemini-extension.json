@@ -1,0 +1,10 @@
+{
+  "name": "prompt2live",
+  "version": "0.3.0",
+  "description": "Publish React prototypes and static HTML sites over HTTPS for seven days. No account or card required.",
+  "mcpServers": {
+    "prompt2live": {
+      "httpUrl": "https://prompt2live.mspincloud.com/mcp/free"
+    }
+  }
+}

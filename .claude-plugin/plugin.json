@@ -1,0 +1,11 @@
+{
+  "name": "prompt2live",
+  "privacyPolicyUrl": "https://prompt2live.mspincloud.com/privacy",
+  "description": "Publish React prototypes and static HTML sites over HTTPS for seven days. No account or card required.",
+  "version": "0.3.0",
+  "author": {
+    "name": "Francesco Gruner"
+  },
+  "homepage": "https://prompt2live.mspincloud.com/plugin",
+  "repository": "https://github.com/francescogruner/prompt2live"
+}
